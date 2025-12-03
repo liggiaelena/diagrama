@@ -59,6 +59,7 @@ src/
 
 - Arraste formas da paleta para o canvas.
 - Conecte formas usando links interativos.
+- Quando um objeto sem pressão é conectado a um que tem ele herdara a pressão
 
 ### Múltiplas Abas
 
@@ -68,3 +69,5 @@ src/
 ### Exibição de Atributos
 
 - Clique em um elemento para visualizar seus atributos (como pressão).
+
+- https://www.loom.com/share/cd569100521347959103be7f1effdc30
